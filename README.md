@@ -5,6 +5,7 @@ A scientifically rigorous, reproducible benchmarking suite evaluating **12 compi
 > **Deep Dives Included:**
 > - [**`FINDINGS.md`**](FINDINGS.md) — Exhaustive hardware-PMU analysis (`IPC`, cache misses, Peak RSS, P95/P99 latency, thermal logs) explaining *why* every language won or lost on every workload.
 > - [**`OPTIMIZATION_GUIDE.md`**](OPTIMIZATION_GUIDE.md) — Practical engineering handbook on *how* to write & build programs at peak optimization and *what language/runtime to use for what*.
+> - [**`UNCHAINED.md`**](UNCHAINED.md) — Bonus **"No-Limits" (`zig-unchained`: Zig `0.17.1` + hand-written Zen 3 `x86_64` inline ASM + `shortcuts=on`)** showcase hitting **571×** on `sieve`, **7×** on `matmul`, **4.8×** on `hashmap-churn`, **4.2×** on `mandelbrot-mt`, and **3.14 GB/s** single-core JSON.
 > - [**`results/20261217-192122/`**](results/20261217-192122/) — Complete raw data (`report.md`, `summary.csv`, `results.json`) from the verified 108/108 full run.
 
 ---

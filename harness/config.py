@@ -41,6 +41,10 @@ ALL_TARGETS = [
     "luajit",
 ]
 
+EXTRA_TARGETS = [
+    "zig-unchained",
+]
+
 ALL_WORKLOADS = [
     "cold-start",
     "nbody",
@@ -232,7 +236,7 @@ def command_for(target: str, workload: str) -> tuple[list[str], dict[str, str]]:
     bname = BIN_NAME_MAP[workload]
     env: dict[str, str] = {}
 
-    if target in ("c-gcc", "c-clang", "cpp-gcc", "cpp-clang", "rust", "zig", "go", "java-aot"):
+    if target in ("c-gcc", "c-clang", "cpp-gcc", "cpp-clang", "rust", "zig", "zig-unchained", "go", "java-aot"):
         exe = str(BUILD_DIR / target / bname)
         cmd = [exe]
         if target == "go":

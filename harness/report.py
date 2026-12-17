@@ -8,7 +8,7 @@ from dataclasses import asdict
 from datetime import datetime
 from pathlib import Path
 
-from .config import ALL_TARGETS, ALL_WORKLOADS, RESULTS_DIR, WORKLOAD_CATEGORIES
+from .config import ALL_TARGETS, ALL_WORKLOADS, EXTRA_TARGETS, RESULTS_DIR, WORKLOAD_CATEGORIES
 from .runner import RunResult
 
 
@@ -17,6 +17,7 @@ def write_reports(results: list[RunResult], meta: dict, out_dir: Path | None = N
         ts = datetime.now().strftime("%Y%m%d-%H%M%S")
         out_dir = RESULTS_DIR / ts
     out_dir.mkdir(parents=True, exist_ok=True)
+    report_targets = [t for t in (ALL_TARGETS + EXTRA_TARGETS) if any(r.target == t for r in results)]
 
     # 1. Raw JSON
     payload = {
@@ -54,7 +55,7 @@ def write_reports(results: list[RunResult], meta: dict, out_dir: Path | None = N
             "cache_miss_pct", "temp_after_c", "http_rps", "checksum",
         ])
         for w in ALL_WORKLOADS:
-            for t in ALL_TARGETS:
+            for t in report_targets:
                 r = by_wt.get((w, t))
                 if not r:
                     continue
@@ -113,7 +114,7 @@ def write_reports(results: list[RunResult], meta: dict, out_dir: Path | None = N
         return (r.median_ms / c_baseline[w]) if c_baseline[w] > 0 else None
 
     board = []
-    for t in ALL_TARGETS:
+    for t in report_targets:
         g_comp = geomean([v for w in ("nbody", "sieve", "matmul") if (v := ratio_for(w, t)) is not None])
         g_mem = geomean([v for w in ("binary-trees", "json-parse", "hashmap-churn") if (v := ratio_for(w, t)) is not None])
         g_conc = geomean([v for w in ("mandelbrot-mt", "http-echo") if (v := ratio_for(w, t)) is not None])
@@ -131,7 +132,7 @@ def write_reports(results: list[RunResult], meta: dict, out_dir: Path | None = N
 
     # Per-workload tables
     for w in ALL_WORKLOADS:
-        w_res = [by_wt[(w, t)] for t in ALL_TARGETS if (w, t) in by_wt]
+        w_res = [by_wt[(w, t)] for t in report_targets if (w, t) in by_wt]
         if not w_res:
             continue
         lines.append(f"## `{w}` ({WORKLOAD_CATEGORIES[w]})")

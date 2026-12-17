@@ -5,6 +5,8 @@ __pycache__/
 src/rust/target/
 src/zig/.zig-cache/
 src/zig/zig-out/
+src/zig-unchained/.zig-cache/
+src/zig-unchained/zig-out/
 *.profraw
 *.profdata
 *.gcda

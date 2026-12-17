@@ -1,0 +1,4 @@
+category,workload,target,ok,median_ms,iqr_ms,p95_ms,p99_ms,vs_c_x,max_rss_mb,ipc,cache_miss_pct,temp_after_c,http_rps,checksum
+CPU-Bound Compute & Math,nbody,c-clang,True,1661.299,11.505,1677.336,1680.259,1.00x,14.80,,,84.9,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,zig,True,1717.357,45.177,1752.274,1757.530,1.03x,14.80,,,83.8,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,zig-unchained,True,1741.415,38.477,1777.299,1781.510,1.05x,14.80,,,83.5,,-0.169075164 -0.169059907

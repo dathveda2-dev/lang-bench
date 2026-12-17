@@ -268,14 +268,14 @@ def build_rust(workloads: list[str], use_pgo: bool = True) -> None:
         shutil.copy2(src / "target" / "release" / b, out_dir / b)
 
 
-def build_zig(workloads: list[str]) -> None:
-    src = SRC_DIR / "zig"
+def build_zig(workloads: list[str], target: str = "zig") -> None:
+    src = SRC_DIR / target
     if not (src / "build.zig").exists():
-        print("[SKIP] zig: build.zig not found yet")
+        print(f"[SKIP] {target}: build.zig not found yet")
         return
-    out_dir = BUILD_DIR / "zig"
+    out_dir = BUILD_DIR / target
     out_dir.mkdir(parents=True, exist_ok=True)
-    print(f"[BUILD:zig] Building with Zig 0.17.1 ({ZIG_BIN}) ReleaseFast + native + LTO")
+    print(f"[BUILD:{target}] Building with Zig 0.17.1 ({ZIG_BIN}) ReleaseFast + native + LTO")
     _run([ZIG_BIN, "build", "-Doptimize=ReleaseFast"], cwd=src)
     zig_bin_dir = src / "zig-out" / "bin"
     for w in workloads:
@@ -439,8 +439,8 @@ def build_targets(targets: list[str], workloads: list[str], use_pgo: bool = True
             build_meson_target(t, workloads, use_pgo=use_pgo)
         elif t == "rust":
             build_rust(workloads, use_pgo=use_pgo)
-        elif t == "zig":
-            build_zig(workloads)
+        elif t in ("zig", "zig-unchained"):
+            build_zig(workloads, target=t)
         elif t == "go":
             build_go(workloads, use_pgo=use_pgo)
         elif t == "java-jit":

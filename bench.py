@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 from harness.builder import build_targets, ensure_datasets
-from harness.config import ALL_TARGETS, ALL_WORKLOADS, get_workloads
+from harness.config import ALL_TARGETS, ALL_WORKLOADS, EXTRA_TARGETS, get_workloads
 from harness.report import write_reports
 from harness.runner import RunResult, run_benchmark, thermal_cooldown
 from harness.validator import run_aa_noise_check, verify_checksums
@@ -28,14 +28,18 @@ def _parse_list(vals: list[str] | None, allowed: list[str], all_flag: bool) -> l
 
 
 def cmd_build(args: argparse.Namespace) -> int:
-    targets = _parse_list(args.target, ALL_TARGETS, args.all)
+    targets = _parse_list(args.target, ALL_TARGETS + EXTRA_TARGETS, args.all)
+    if args.all:
+        targets = list(ALL_TARGETS)
     workloads = _parse_list(args.workload, ALL_WORKLOADS, not args.workload)
     build_targets(targets, workloads, use_pgo=not args.no_pgo)
     return 0
 
 
 def cmd_verify(args: argparse.Namespace) -> int:
-    targets = _parse_list(args.target, ALL_TARGETS, args.all)
+    targets = _parse_list(args.target, ALL_TARGETS + EXTRA_TARGETS, args.all)
+    if args.all:
+        targets = list(ALL_TARGETS)
     workloads = _parse_list(args.workload, ALL_WORKLOADS, not args.workload)
     ensure_datasets()
     specs = get_workloads()
@@ -74,7 +78,9 @@ def cmd_aa_check(args: argparse.Namespace) -> int:
 
 
 def cmd_run(args: argparse.Namespace) -> int:
-    targets = _parse_list(args.target, ALL_TARGETS, args.all)
+    targets = _parse_list(args.target, ALL_TARGETS + EXTRA_TARGETS, args.all)
+    if args.all:
+        targets = list(ALL_TARGETS)
     workloads = _parse_list(args.workload, ALL_WORKLOADS, not args.workload)
     ensure_datasets()
     specs = get_workloads()

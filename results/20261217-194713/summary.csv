@@ -1,0 +1,37 @@
+category,workload,target,ok,median_ms,iqr_ms,p95_ms,p99_ms,vs_c_x,max_rss_mb,ipc,cache_miss_pct,temp_after_c,http_rps,checksum
+Startup & CLI Latency,cold-start,c-gcc,True,1.833,0.159,2.098,2.319,1.00x,14.83,0.79,37.78,64.5,,a58af31d
+Startup & CLI Latency,cold-start,c-clang,True,1.880,0.202,2.206,2.394,1.03x,14.86,0.93,36.61,64.5,,a58af31d
+Startup & CLI Latency,cold-start,zig,True,1.603,0.146,1.854,1.972,0.87x,14.84,1.68,41.35,64.4,,a58af31d
+Startup & CLI Latency,cold-start,zig-unchained,True,1.547,0.167,1.855,1.983,0.84x,14.85,2.37,24.35,64.4,,a58af31d
+CPU-Bound Compute & Math,nbody,c-gcc,True,2653.705,41.620,2806.756,2817.228,1.57x,14.82,2.15,3.68,82.8,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,c-clang,True,1688.990,53.403,1740.854,1749.031,1.00x,14.82,2.01,4.67,84.2,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,zig,True,1728.846,38.413,1786.349,1797.328,1.02x,14.83,2.03,1.10,83.0,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,zig-unchained,True,2451.577,12.601,2470.398,2476.811,1.45x,14.83,1.62,0.80,81.6,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,sieve,c-gcc,True,273.535,0.195,273.834,273.898,1.00x,14.83,4.59,0.65,85.6,,50847534:999999937
+CPU-Bound Compute & Math,sieve,c-clang,True,403.153,1.032,405.210,405.800,1.47x,14.83,3.99,0.79,86.2,,50847534:999999937
+CPU-Bound Compute & Math,sieve,zig,True,411.690,1.338,419.651,421.874,1.51x,14.83,4.01,1.17,86.4,,50847534:999999937
+CPU-Bound Compute & Math,sieve,zig-unchained,True,0.479,0.078,0.562,0.571,0.00x,40.31,1.13,1.72,86.2,,50847534:999999937
+CPU-Bound Compute & Math,matmul,c-gcc,True,216.729,4.566,239.601,243.341,1.22x,106.09,0.65,8.55,83.1,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,c-clang,True,178.329,11.557,195.638,198.205,1.00x,114.68,0.74,8.98,73.1,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,zig,True,138.573,3.221,141.932,142.188,0.78x,103.89,1.21,8.22,68.6,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,zig-unchained,True,25.641,1.962,28.072,28.208,0.14x,111.96,1.73,12.35,67.2,,8.000000 6172.654534
+"Memory, Allocation & Data Structures",binary-trees,c-gcc,True,953.258,6.994,964.745,966.054,1.00x,129.31,3.16,1.32,86.0,,613766494
+"Memory, Allocation & Data Structures",binary-trees,c-clang,True,2014.684,25.109,2037.337,2037.843,2.11x,129.35,2.54,1.55,86.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,zig,True,1483.973,10.590,1527.905,1535.646,1.56x,224.03,2.33,1.05,86.8,,613766494
+"Memory, Allocation & Data Structures",binary-trees,zig-unchained,True,0.000,0.000,0.000,0.000,0.00x,14.75,0.22,29.68,86.8,,613766494
+"Memory, Allocation & Data Structures",json-parse,c-gcc,True,69.224,0.359,69.568,69.607,1.00x,115.30,3.22,1.37,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,c-clang,True,69.515,0.491,70.009,70.048,1.00x,115.14,3.50,1.30,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,zig,True,73.238,0.991,73.589,73.603,1.06x,99.91,3.62,1.09,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,zig-unchained,True,33.394,0.267,33.557,33.580,0.48x,99.94,2.43,1.12,86.4,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",hashmap-churn,c-gcc,True,380.873,26.080,465.225,477.027,1.00x,34.27,0.92,47.52,84.4,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,c-clang,True,417.062,8.041,457.769,464.905,1.10x,33.86,0.84,47.82,83.0,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,zig,True,404.828,12.521,421.299,424.237,1.06x,19.66,0.71,47.85,82.4,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,zig-unchained,True,79.826,0.352,80.318,80.348,0.21x,14.84,0.69,26.93,83.1,,67ffc16c
+Concurrency & Parallelism,mandelbrot-mt,c-gcc,True,369.054,3.142,371.644,372.154,1.22x,32.46,1.76,2.50,79.1,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,c-clang,True,303.689,12.564,357.860,367.676,1.00x,33.95,1.25,3.72,72.1,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,zig,True,256.092,1.786,257.511,257.580,0.84x,37.67,1.50,4.08,70.9,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,zig-unchained,True,71.658,0.870,72.225,72.301,0.24x,39.53,1.75,2.72,67.8,,06a0d252
+Concurrency & Parallelism,http-echo,c-gcc,True,0.004,0.000,8.889,9.313,1.00x,253.58,,,65.8,245653.2,"OK(0_errors,rps=245653.2)"
+Concurrency & Parallelism,http-echo,c-clang,True,0.004,0.000,9.197,9.563,1.01x,253.23,,,66.2,242355.0,"OK(0_errors,rps=242355.0)"
+Concurrency & Parallelism,http-echo,zig,True,0.004,0.000,8.919,9.367,1.00x,198.68,,,66.5,244808.7,"OK(0_errors,rps=244808.7)"
+Concurrency & Parallelism,http-echo,zig-unchained,True,0.004,0.000,9.060,9.432,1.01x,200.73,,,66.8,242084.2,"OK(0_errors,rps=242084.2)"
