@@ -1,0 +1,109 @@
+category,workload,target,ok,median_ms,iqr_ms,p95_ms,p99_ms,vs_c_x,max_rss_mb,ipc,cache_miss_pct,temp_after_c,http_rps,checksum
+Startup & CLI Latency,cold-start,c-gcc,True,1.930,0.172,2.172,2.306,1.01x,14.81,0.62,36.96,72.1,,a58af31d
+Startup & CLI Latency,cold-start,c-clang,True,1.915,0.192,2.229,2.416,1.00x,14.79,0.77,38.00,72.0,,a58af31d
+Startup & CLI Latency,cold-start,cpp-gcc,True,1.923,0.191,2.303,2.516,1.00x,14.80,0.85,39.94,71.9,,a58af31d
+Startup & CLI Latency,cold-start,cpp-clang,True,1.929,0.196,2.287,2.695,1.01x,14.81,0.95,38.27,71.8,,a58af31d
+Startup & CLI Latency,cold-start,rust,True,2.108,0.231,2.472,2.517,1.10x,14.84,1.06,33.97,71.6,,a58af31d
+Startup & CLI Latency,cold-start,zig,True,1.661,0.216,1.913,1.968,0.87x,14.85,1.69,38.57,71.5,,a58af31d
+Startup & CLI Latency,cold-start,go,True,2.510,0.247,2.830,3.101,1.31x,14.86,0.91,30.18,71.4,,a58af31d
+Startup & CLI Latency,cold-start,java-jit,True,65.400,1.040,68.150,69.045,34.15x,65.46,1.10,26.86,81.5,,a58af31d
+Startup & CLI Latency,cold-start,java-aot,True,3.376,0.409,4.247,5.220,1.76x,14.88,0.96,34.95,81.2,,a58af31d
+Startup & CLI Latency,cold-start,node,True,31.443,1.533,33.845,35.595,16.42x,56.91,1.72,23.46,82.2,,a58af31d
+Startup & CLI Latency,cold-start,deno,True,20.440,0.807,22.612,23.857,10.67x,36.11,1.80,19.89,81.2,,a58af31d
+Startup & CLI Latency,cold-start,luajit,True,3.292,0.188,3.674,3.954,1.72x,14.86,2.54,29.17,80.9,,a58af31d
+CPU-Bound Compute & Math,nbody,c-gcc,True,2646.069,4.136,2655.408,2658.089,1.58x,14.84,2.15,4.31,85.1,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,c-clang,True,1672.129,2.517,1678.699,1681.590,1.00x,14.85,1.66,4.62,86.0,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,cpp-gcc,True,2697.591,33.647,2740.336,2750.943,1.61x,14.86,2.15,9.08,85.1,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,cpp-clang,True,1716.005,4.449,1724.996,1725.976,1.03x,14.80,2.01,8.78,86.6,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,rust,True,1734.959,9.862,1753.050,1757.020,1.04x,14.86,2.15,8.48,86.4,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,zig,True,1722.702,9.216,1742.249,1746.392,1.03x,14.87,2.04,1.10,86.5,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,go,True,2821.244,13.634,2845.139,2849.814,1.69x,14.87,2.35,10.83,86.2,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,java-jit,True,1977.350,18.284,2234.103,2382.838,1.18x,4242.34,1.87,17.01,86.2,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,java-aot,True,1912.774,27.866,1947.558,1954.964,1.14x,22.08,1.76,11.68,86.0,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,node,True,3738.434,43.666,3778.605,3779.098,2.24x,61.10,2.56,16.81,86.5,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,deno,True,3786.116,13.436,3807.554,3808.423,2.26x,41.18,2.57,15.54,86.4,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,nbody,luajit,True,2835.238,7.025,2851.747,2853.926,1.70x,14.79,2.42,13.03,84.8,,-0.169075164 -0.169059907
+CPU-Bound Compute & Math,sieve,c-gcc,True,278.875,1.317,279.487,279.616,1.00x,14.82,4.59,1.66,86.0,,50847534:999999937
+CPU-Bound Compute & Math,sieve,c-clang,True,429.196,2.123,444.200,448.367,1.54x,14.89,4.00,0.99,86.4,,50847534:999999937
+CPU-Bound Compute & Math,sieve,cpp-gcc,True,278.215,0.319,278.468,278.511,1.00x,14.89,4.55,1.80,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,cpp-clang,True,404.691,0.307,405.280,405.339,1.45x,14.89,4.04,4.79,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,rust,True,403.868,1.132,405.419,405.825,1.45x,14.89,3.95,5.82,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,zig,True,407.743,0.584,412.388,413.788,1.46x,14.90,3.99,3.89,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,go,True,367.176,0.553,367.634,367.732,1.32x,14.90,4.16,3.21,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,java-jit,True,547.154,5.250,631.858,660.189,1.96x,4221.62,3.81,17.13,86.2,,50847534:999999937
+CPU-Bound Compute & Math,sieve,java-aot,True,500.154,1.378,501.986,502.188,1.79x,22.00,4.59,3.29,86.4,,50847534:999999937
+CPU-Bound Compute & Math,sieve,node,True,645.046,143.827,934.768,937.218,2.31x,62.55,4.92,7.39,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,deno,True,563.212,3.009,565.806,566.098,2.02x,41.73,5.20,5.68,86.5,,50847534:999999937
+CPU-Bound Compute & Math,sieve,luajit,True,648.821,1.264,650.646,650.811,2.33x,14.91,3.78,2.66,86.6,,50847534:999999937
+CPU-Bound Compute & Math,matmul,c-gcc,True,188.302,6.925,197.738,198.470,1.14x,106.18,0.75,9.00,84.0,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,c-clang,True,165.165,11.882,195.736,199.740,1.00x,114.68,0.72,9.12,73.6,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,cpp-gcc,True,182.453,19.403,190.855,190.872,1.10x,108.09,0.70,9.72,68.5,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,cpp-clang,True,190.380,14.241,208.228,209.928,1.15x,115.66,0.75,7.62,67.1,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,rust,True,131.580,0.287,133.002,133.287,0.80x,98.71,1.22,10.09,66.5,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,zig,True,125.599,4.269,129.340,129.547,0.76x,103.88,1.43,9.43,65.9,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,go,True,139.855,2.225,142.248,142.499,0.85x,132.46,2.52,9.55,66.0,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,java-jit,True,204.654,21.029,208.391,208.594,1.24x,4362.62,0.69,29.03,70.1,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,java-aot,True,159.639,2.897,164.092,164.486,0.97x,165.99,3.03,10.37,68.2,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,node,True,3296.110,38.071,3358.148,3363.447,19.96x,353.69,2.87,35.47,69.5,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,deno,True,3005.451,139.609,3219.157,3245.719,18.20x,317.58,2.79,40.47,71.6,,8.000000 6172.654534
+CPU-Bound Compute & Math,matmul,luajit,True,1322.425,65.472,1385.471,1386.491,8.01x,98.20,1.76,50.50,72.1,,8.000000 6172.654534
+"Memory, Allocation & Data Structures",binary-trees,c-gcc,True,948.083,16.678,981.393,985.020,1.00x,129.36,3.14,1.27,86.4,,613766494
+"Memory, Allocation & Data Structures",binary-trees,c-clang,True,2118.054,39.626,2163.368,2165.374,2.23x,129.37,2.42,1.50,86.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,cpp-gcc,True,2088.220,6.941,2090.712,2090.824,2.20x,131.38,4.26,1.41,86.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,cpp-clang,True,3069.690,38.896,3109.164,3110.057,3.24x,130.32,3.60,1.57,86.5,,613766494
+"Memory, Allocation & Data Structures",binary-trees,rust,True,2504.569,65.350,2669.666,2698.545,2.64x,129.80,2.41,6.07,86.4,,613766494
+"Memory, Allocation & Data Structures",binary-trees,zig,True,1597.202,9.763,1610.491,1611.212,1.68x,224.03,2.25,1.06,86.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,go,True,1126.454,8.892,1135.588,1136.971,1.19x,276.70,3.76,1.24,86.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,java-jit,True,2450.372,20.546,2550.030,2566.899,2.58x,4215.97,2.53,5.14,86.1,,613766494
+"Memory, Allocation & Data Structures",binary-trees,java-aot,True,2118.364,88.843,2188.242,2188.902,2.23x,2931.98,3.12,2.45,86.8,,613766494
+"Memory, Allocation & Data Structures",binary-trees,node,True,9947.516,38.655,10045.058,10058.831,10.49x,1589.19,2.54,11.56,85.6,,613766494
+"Memory, Allocation & Data Structures",binary-trees,deno,True,9409.263,205.675,9477.200,9482.782,9.92x,1572.44,2.36,10.87,85.5,,613766494
+"Memory, Allocation & Data Structures",binary-trees,luajit,True,20781.908,14.671,20886.670,20905.963,21.92x,301.63,3.04,6.11,86.6,,613766494
+"Memory, Allocation & Data Structures",json-parse,c-gcc,True,68.771,0.192,69.135,69.187,1.00x,115.30,3.28,1.39,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,c-clang,True,69.286,0.154,69.766,69.846,1.01x,113.04,3.57,1.29,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,cpp-gcc,True,66.024,0.660,66.715,66.763,0.96x,115.30,3.10,1.62,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,cpp-clang,True,71.069,0.379,71.776,71.899,1.03x,113.14,3.45,1.28,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,rust,True,74.425,0.299,74.538,74.541,1.08x,114.29,3.46,1.29,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,zig,True,72.157,0.201,72.387,72.414,1.05x,99.95,3.73,1.07,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,go,True,107.444,0.275,107.681,107.683,1.56x,204.39,4.06,0.88,86.6,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,java-jit,True,74.730,69.816,189.265,198.214,1.09x,4336.23,3.07,17.45,86.4,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,java-aot,True,90.100,0.129,90.230,90.244,1.31x,321.47,3.57,1.81,86.4,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,node,True,663.956,4.972,685.354,689.056,9.65x,253.55,2.97,7.70,86.5,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,deno,True,601.501,11.692,612.914,612.977,8.75x,229.54,3.17,7.96,86.4,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",json-parse,luajit,True,264.133,0.163,265.010,265.159,3.84x,203.79,3.08,5.52,86.4,,34243:342619900:8755549
+"Memory, Allocation & Data Structures",hashmap-churn,c-gcc,True,368.132,8.251,379.358,380.008,1.00x,34.18,0.94,47.68,85.8,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,c-clang,True,401.565,3.819,421.628,425.468,1.09x,33.86,0.91,47.32,85.8,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,cpp-gcc,True,476.370,5.374,480.180,480.410,1.29x,44.19,0.74,47.35,84.1,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,cpp-clang,True,501.295,11.105,587.066,602.872,1.36x,40.12,0.72,47.45,83.8,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,rust,True,600.122,5.553,611.583,612.811,1.63x,41.33,0.54,53.95,81.0,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,zig,True,399.935,16.022,416.865,417.467,1.09x,19.66,0.73,48.05,83.6,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,go,True,415.497,9.866,431.354,433.268,1.13x,62.39,0.97,47.45,85.2,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,java-jit,True,368.774,7.203,399.332,404.301,1.00x,4242.84,1.38,36.87,86.6,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,java-aot,True,404.495,1.353,406.367,406.731,1.10x,207.27,1.33,48.79,86.9,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,node,True,3143.084,77.285,3528.435,3596.011,8.54x,617.09,0.43,36.94,78.1,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,deno,True,2878.414,74.641,3017.125,3033.569,7.82x,599.43,0.43,38.69,78.0,,67ffc16c
+"Memory, Allocation & Data Structures",hashmap-churn,luajit,True,3050.987,25.846,3107.549,3116.899,8.29x,69.80,0.73,26.39,76.9,,67ffc16c
+Concurrency & Parallelism,mandelbrot-mt,c-gcc,True,288.099,43.947,332.634,334.364,1.00x,31.96,1.76,2.79,75.9,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,c-clang,True,289.130,0.697,290.707,290.981,1.00x,33.79,1.25,2.42,73.4,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,cpp-gcc,True,271.407,2.143,271.781,271.835,0.94x,34.50,1.76,2.55,72.5,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,cpp-clang,True,269.555,4.482,272.424,272.760,0.94x,35.16,1.29,2.48,73.1,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,rust,True,257.646,0.923,259.433,259.709,0.89x,32.87,2.06,3.38,72.4,,679553d2
+Concurrency & Parallelism,mandelbrot-mt,zig,True,245.338,2.888,247.887,247.962,0.85x,39.52,1.48,1.87,72.1,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,go,True,264.541,1.212,265.428,265.537,0.92x,42.34,2.33,2.55,71.9,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,java-jit,True,422.485,16.723,429.648,430.860,1.47x,4396.15,0.81,38.94,71.5,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,java-aot,True,393.551,46.972,481.600,489.826,1.37x,63.20,2.57,3.26,71.4,,06a0d252
+Concurrency & Parallelism,mandelbrot-mt,node,True,1903.401,35.251,1929.616,1930.207,6.61x,286.84,1.52,18.87,71.1,,679553d2
+Concurrency & Parallelism,mandelbrot-mt,deno,True,1824.073,16.715,1852.568,1855.062,6.33x,252.55,1.45,14.18,71.5,,679553d2
+Concurrency & Parallelism,mandelbrot-mt,luajit,True,2518.963,73.280,2616.085,2620.911,8.74x,33.17,1.72,5.53,72.8,,679553d2
+Concurrency & Parallelism,http-echo,c-gcc,True,0.004,0.000,8.482,8.853,1.01x,253.55,,,69.1,258009.2,"OK(0_errors,rps=258009.2)"
+Concurrency & Parallelism,http-echo,c-clang,True,0.004,0.000,8.158,8.661,1.00x,253.33,,,67.2,261742.9,"OK(0_errors,rps=261742.9)"
+Concurrency & Parallelism,http-echo,cpp-gcc,True,0.004,0.000,8.714,9.095,1.06x,253.59,,,66.2,247992.4,"OK(0_errors,rps=247992.4)"
+Concurrency & Parallelism,http-echo,cpp-clang,True,0.004,0.000,8.744,9.209,1.06x,253.39,,,66.5,247362.6,"OK(0_errors,rps=247362.6)"
+Concurrency & Parallelism,http-echo,rust,True,0.004,0.000,8.640,9.041,1.06x,56.89,,,66.6,247050.9,"OK(0_errors,rps=247050.9)"
+Concurrency & Parallelism,http-echo,zig,True,0.004,0.000,8.677,8.979,1.06x,196.93,,,66.6,247748.5,"OK(0_errors,rps=247748.5)"
+Concurrency & Parallelism,http-echo,go,True,0.004,0.000,9.542,9.847,1.17x,32.18,,,67.1,222923.5,"OK(0_errors,rps=222923.5)"
+Concurrency & Parallelism,http-echo,java-jit,True,0.005,0.000,10.105,10.443,1.24x,4219.32,,,67.1,210950.0,"OK(0_errors,rps=210950.0)"
+Concurrency & Parallelism,http-echo,java-aot,True,0.005,0.000,10.184,10.505,1.26x,1264.74,,,67.5,207333.6,"OK(0_errors,rps=207333.6)"
+Concurrency & Parallelism,http-echo,node,True,0.009,0.000,27.050,36.107,2.35x,1530.67,,,66.6,111467.0,"OK(0_errors,rps=111467.0)"
+Concurrency & Parallelism,http-echo,deno,True,0.005,0.000,10.331,10.602,1.26x,544.75,,,67.4,208313.0,"OK(0_errors,rps=208313.0)"
+Concurrency & Parallelism,http-echo,luajit,True,0.005,0.000,10.040,10.421,1.22x,27.68,,,67.6,214026.8,"OK(0_errors,rps=214026.8)"

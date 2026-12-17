@@ -1,0 +1,14 @@
+build/
+data/
+__pycache__/
+*.pyc
+src/rust/target/
+src/zig/.zig-cache/
+src/zig/zig-out/
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+*.iprof
+*.pgo
+*.jsa

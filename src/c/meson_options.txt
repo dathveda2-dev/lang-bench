@@ -1,0 +1,1 @@
+option('use_clang', type: 'boolean', value: false)
